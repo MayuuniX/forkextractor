@@ -1,0 +1,1 @@
+sed -n '1001,1250p' /tmp/forge-full-study.txt

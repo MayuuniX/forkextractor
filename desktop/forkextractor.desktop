@@ -1,0 +1,9 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=ForkExtractor
+Comment=MayuuniX module and repository harvesting tool
+Exec=/usr/local/bin/forkextractor --gui
+Icon=applications-development
+Terminal=false
+Categories=Development;Utility;
